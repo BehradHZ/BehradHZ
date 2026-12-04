@@ -34,7 +34,7 @@ text { font-family:"Cascadia Mono","SFMono-Regular",Menlo,Consolas,monospace; wh
 <text x="535" y="298" class="key">project</text>
 <text x="690" y="298" class="value">comic-weather</text>
 <text x="535" y="325" class="key">github</text>
-<text x="690" y="325" class="value">9 repos · 45 stars · 39 followers</text>
+<text x="690" y="325" class="value">9 repos · 46 stars · 39 followers</text>
 <text x="535" y="352" class="key">last push</text>
 <text x="690" y="352" class="value">comic-weather · 2026-12-03</text>
 <text x="535" y="379" class="key">shipped</text>
